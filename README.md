@@ -1,4 +1,4 @@
-# SimpleX Theme Creator
+# SimpleX Chat Theme Creator
 
 A visual color editor for [SimpleX Chat](https://simplex.chat) themes. Pick a color for each part of the app, see the result live on a chat list and a conversation, then download the `.theme` file and import it in the app.
 
